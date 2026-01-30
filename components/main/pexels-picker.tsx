@@ -50,7 +50,7 @@ export default function PexelsPicker({ open, onSelect, onClose }: Props) {
                 `https://api.pexels.com/v1/search?${params}`,
                 {
                     headers: {
-                        Authorization: process.env.NEXT_PUBLIC_PEXELS_KEY!,
+                        Authorization: "8LbiOMidxRPyGe7lcR9n1rcxuTlstVlC9UVgDDHWmG7KRMw11FsHbtxY",
                     },
                 }
             )
